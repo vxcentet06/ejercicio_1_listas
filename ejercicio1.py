@@ -10,3 +10,13 @@ Como prototipo, usted desarrolla un algoritmo que permite
 almacenar un número variable de alumnos a un curso, pero con
 un máximo de 30 por curso.
 Construya el código que responda a los siguientes resultados """
+
+
+while True:
+    try:
+        cant_alumnos = int(input("Ingrese la cantidad de alumnos a registrar: "))
+        if cant_alumnos > 0 and cant_alumnos <= 30:
+            break
+        raise ValueError
+    except:
+        print("La cantidad no puede ser mayor a 30 y debe ser un numero entero positivo")
